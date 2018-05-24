@@ -2,6 +2,7 @@ I am the work.
 
 ### Life Reference
 
+* [[Gift List]]
 * [[Happiness]]
 * [[Interviewing]]
 * [[Working]]
