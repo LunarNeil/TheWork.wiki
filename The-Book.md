@@ -10,3 +10,4 @@
 * The Toll of Life
 * The Price of Violence
 * Trauma and Abuse
+* It's not me, it's the world. It will go back to normal.
