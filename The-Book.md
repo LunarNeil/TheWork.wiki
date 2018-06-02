@@ -15,3 +15,5 @@
 * Revenge
 * The Unknown Self
 * Beksiński’s Hells
+* Hearts of Stone
+* Redemption of Blood
