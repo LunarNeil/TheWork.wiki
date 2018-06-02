@@ -11,3 +11,7 @@
 * The Price of Violence
 * Trauma and Abuse
 * It's not me, it's the world. It will go back to normal.
+* Ritual Humiliations
+* Revenge
+* The Unknown Self
+* Beksiński’s Hells
