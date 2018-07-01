@@ -1,3 +1,5 @@
+https://www.econlib.org/library/Buchanan/buchCv3.html?chapter_num=16#book-reader
+
 * Introduction: rules to rule by
 * The rules of politics
 * Coming to power
