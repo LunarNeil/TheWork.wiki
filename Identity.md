@@ -12,6 +12,10 @@
 * Feeling like a drag others
 
 ## Struggles
-* Group events are very trying
+* Can feel trapped by group activities 
 * Family get-togethers can feel very forced
 * Strong desire for more alone time
+* Competitive with food
+* Worried about my own reactions to things
+* Anxiety about neglecting hobbies
+* Pressure to define myself 
