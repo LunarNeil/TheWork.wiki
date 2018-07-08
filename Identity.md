@@ -18,4 +18,5 @@
 * Competitive with food
 * Worried about my own reactions to things
 * Anxiety about neglecting hobbies
-* Pressure to define myself 
+* Pressure to define myself
+* Feel like I sacrifice all my time and it's not enough 
