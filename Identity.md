@@ -14,6 +14,8 @@
 ## Struggles
 * Can feel trapped by group activities 
 * Feel trapped all the time really
+* House mess makes me extremely anxious
+* Feel like there's too much stuff in the house and not enough of me
 * Family get-togethers can feel very forced
 * Strong desire for more alone time
 * Competitive with food
