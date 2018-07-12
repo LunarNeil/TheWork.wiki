@@ -12,6 +12,7 @@
 * Feeling like a drag others
 
 ## Struggles
+* Never feel like I know what is expected 
 * Can feel trapped by group activities 
 * Feel trapped all the time really
 * House mess makes me extremely anxious
@@ -22,10 +23,14 @@
 * Competitive with food
 * Got so mad I wouldn't eat 
 * Feel strong emotional impulses to be alone or reject socializing that don't make any sense to me
-* Hard time advocating for myself in some situations 
+* Hard time advocating for myself in some situations
+* Don't want people to make an extra effort and remember it 
+* Don't want people to make the wrong efforts helpfully
+* It would require me to put myself out in a way that could be rude 
 * Afraid of acting angrily or selfishly and upsetting people
 * Anxiety about the "levels" of my responses 
-* Very strong feelings of resentment 
+* Isolate myself or hide feelings then I get nervous about re-intergrating
+* Very strong feelings of resentment
 * Catastrophizing makes me feel better than sad and confused 
 * Worried about my own reactions to things
 * Anxiety about neglecting hobbies
