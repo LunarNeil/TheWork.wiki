@@ -12,6 +12,10 @@
 * Feeling like a drag others
 
 ## Struggles
+* Feel like people are always slowing me down or interrupting me
+* Frustrated with the sluggishness of others, especially at work
+* Shuffling or puttering around in my workspace makes me angry
+* Would rather people just focus on their work
 * Never feel like I know what is expected 
 * Can feel trapped by group activities 
 * Feel trapped all the time really
