@@ -18,6 +18,7 @@
 * Feel like there's too much stuff in the house and not enough of me
 * Family get-togethers can feel very forced
 * Strong desire for more alone time
+* Don't need to worry about my emotions when I'm alone 
 * Competitive with food
 * Got so mad I wouldn't eat 
 * Feel strong emotional impulses to be alone or reject socializing that don't make any sense to me
