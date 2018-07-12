@@ -19,6 +19,13 @@
 * Family get-togethers can feel very forced
 * Strong desire for more alone time
 * Competitive with food
+* Got so mad I wouldn't eat 
+* Feel strong emotional impulses to be alone or reject socializing that don't make any sense to me
+* Hard time advocating for myself in some situations 
+* Afraid of acting angrily or selfishly and upsetting people
+* Anxiety about the "levels" of my responses 
+* Very strong feelings of resentment 
+* Catastrophizing makes me feel better than sad and confused 
 * Worried about my own reactions to things
 * Anxiety about neglecting hobbies
 * Pressure to define myself
