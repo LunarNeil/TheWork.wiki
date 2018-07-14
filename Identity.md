@@ -41,4 +41,5 @@
 * Pressure to define myself
 * Feel like I sacrifice all my time and it's not enough
 * Radio at work makes me really upset and I have a hard time focusing
-* Nora thinks I have fugues, but I don't 
+* Nora thinks I have fugues, but I don't
+* Communication and planning problems 
