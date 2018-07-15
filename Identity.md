@@ -42,4 +42,5 @@
 * Feel like I sacrifice all my time and it's not enough
 * Radio at work makes me really upset and I have a hard time focusing
 * Nora thinks I have fugues, but I don't
-* Communication and planning problems 
+* Communication and planning problems
+* Having to sidle around furniture and messes makes me so angry and that makes me tense about Nora getting mad at me because she knows I blame her for this stuff, because she's absolutely terrible at cleaning and puts in zero effort, but makes a ton of mess and complains about being overwhelemed
