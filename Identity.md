@@ -33,7 +33,7 @@
 * It would require me to put myself out in a way that could be rude 
 * Afraid of acting angrily or selfishly and upsetting people
 * Anxiety about the "levels" of my responses 
-* Isolate myself or hide feelings then I get nervous about re-intergrating
+* Isolate myself or hide feelings then I get nervous about re-integrating
 * Very strong feelings of resentment
 * Catastrophizing makes me feel better than sad and confused 
 * Worried about my own reactions to things
@@ -44,3 +44,8 @@
 * Nora thinks I have fugues, but I don't
 * Communication and planning problems
 * Having to sidle around furniture and messes makes me so angry and that makes me tense about Nora getting mad at me because she knows I blame her for this stuff, because she's absolutely terrible at cleaning and puts in zero effort, but makes a ton of mess and complains about being overwhelemed
+* 12:30 to 4:00 scheduled commitments on each day of the weekend, with at least a 1 hour car ride on the front and back, and often a meal stop. Gives me very little opportunity to recharge.
+
+### No Recharge Time
+
+### 
