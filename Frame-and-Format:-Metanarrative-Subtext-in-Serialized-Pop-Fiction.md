@@ -1,3 +1,30 @@
+## IDEAS
+* Frames as the essential nature of art.
+* Framing as the focus defining what you see and what is important.
+* Anne with an E, because why not
+* Demands of the format: serialization, the Simpsons, magic reset buttons, time as a flat circle, mythology, and Star Wars.
+* Separating Batman from Bruce Wayne ...and _The Batman_ from individual Batman stories.
+* Dark Knights: Batman, Batman Returns, Joker, Rorsach, Owl, The Fixer, The Punisher, and Black Panther.
+* Gotham by Night: Crime and Corruption
+* Socioeconomics of corruption and crime in the real world
+* "You can't say ____ anymore": codewords and dogwhistles in the war on crime, drugs, and poverty
+* Prisons in Comics
+* Modern perspectives on prisons, prison reform, and prison abolition
+* The Killing Joke and the Joker
+* Mental Illness in Pop Culture
+* Batman as a revenge fantasy
+* Batman as a power fantasy
+* The Dark Knight against the Boy Scout: competitive moral antagonism in hero media
+* Batman transformed from an individual to a point of view, within the Justice League
+* Batman as Robin Hood
+* Batman as Vigilante
+* The Hero We Deserve: Batman as Societal critique on morality, weakness, punishment, and the nature of crime
+* Crime Alley: Batman's origin and destiny as justification of violence and the framing of the perfect wealthy white origin story.
+* Batman as Marxist Mythology in the lens of the systemic futility of individual action and wealth
+* Batman as Fascist Mythology in the lens of the gaps of effective resolution to systemic degeneracy
+
+### Source Text
+
 The framing of the interrelationship between Batman, Gotham, and the criminal elements are designed to preclude any solution to Gotham's problems except violence. Batman is born from violence and exists to commit violence, on a metanarrative level.
 
 On top of that, the only violence that works is Batman. Which is to suggest the only legitimate violence is Batman, even if Batman doesn't know that or seem to act on that knowledge. More on that in a second.
