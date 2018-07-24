@@ -11,6 +11,7 @@ I am the work.
 
 ### Design File
 
+* [[Frame and Format: Metanarrative Subtext in Serialized Pop Fiction]]
 * [[Bull Moose]]
 * [[The Book]]
 * [[Noir]]
