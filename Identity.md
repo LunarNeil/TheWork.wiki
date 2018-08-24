@@ -11,6 +11,41 @@
 * Imposing on other people
 * Feeling like a drag others
 
+## ADHD?
+* Symptoms sound familiar
+* Have structured my life to avoid tasks that bore me or take a long time to do
+* Feeling like interrupted a lot and that causes tasks to take a really long time 
+* Need big blocks of time to get anything important done
+* Life allows me to only do one thing a day so I can focus on it and nothing else
+* Wife handles most daily upkeep and we automate most of our bills so as to not forget
+* Lots of routines designed to avoid losing things
+* Job allows me to waste a lot of time
+* Routed away all my phone calls
+* Have absolutely nothing on my desk so I don't have the "messy desk" issue
+* Tend to try for super organization, often not very usefully, as a way to structure things
+* For example, my cookbook with meal plans that I redo freqeuntly
+* Radio distracts me constantly
+* Always working on multiple things or coming up with ideas as a way to keep my brain busy
+* Used to pace in a circle while thinking up my "guys" for hours a day
+* Think better while moving and do many tasks (game playing, eating, chatting) standing or while busy
+* Hurry up and wait or waste time and then rush to finish always
+* Frustrating diagnosis process
+* Rough day after initial evaluation
+* 3 week lag until full test
+* Seems like grades contraindicate ADHD but was not able to keep it together when Nora and Staunton happened
+* Smiliey Faces in grade school
+* Trouble for talking in class
+* Stoic philosophy since NNHS similar to CBT
+* Brother was diagnosed but never treated
+* Mom probably has it
+* Trouble getting back to sleep at this moment
+* Had to get up and make a bunch of notes
+* Mercurial mood swings and extremely low threshold for patience
+* Failed to follow through on a big complicated task that I had wanted to do and agonized over it
+* Everyone says I am a perfectionist
+* Hard time finishing a task I have 90% completed and always worry that I'm going to self-sabotage again
+* Feel like I perform best under pressure but big tasks cannot get finished like that
+
 ## Struggles
 * Feel like people are always slowing me down or interrupting me
 * Frustrated with the sluggishness of others, especially at work
