@@ -13,6 +13,7 @@
 
 ## ADHD?
 * Symptoms sound familiar, but maybe I don't have it. I have an extremely active internal life with constant daydreaming and creativity which helps me cope. I don't trust my impulses often but in many cases I have to act on them to get anything done. 
+* Difficulty changing focus
 * Have structured my life to avoid tasks that bore me or take a long time to do
 * Feeling like interrupted a lot and that causes tasks to take a really long time 
 * Need big blocks of time to get anything important done
