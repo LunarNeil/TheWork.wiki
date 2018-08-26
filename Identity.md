@@ -12,7 +12,7 @@
 * Feeling like a drag others
 
 ## ADHD?
-* Symptoms sound familiar
+* Symptoms sound familiar, but maybe I don't have it. I have an extremely active internal life with constant daydreaming and creativity which helps me cope. I don't trust my impulses often but in many cases I have to act on them to get anything done. 
 * Have structured my life to avoid tasks that bore me or take a long time to do
 * Feeling like interrupted a lot and that causes tasks to take a really long time 
 * Need big blocks of time to get anything important done
@@ -45,6 +45,11 @@
 * Everyone says I am a perfectionist
 * Hard time finishing a task I have 90% completed and always worry that I'm going to self-sabotage again
 * Feel like I perform best under pressure but big tasks cannot get finished like that
+* Struggle with patience and caring about what others are saying in conversations
+* Forgetfulness extremely disruptive to daily life, have to rely on habits, anxiety about messes and clean well but hard to keep up and things seem to pile up in bins. Smiley faces as a kid. 
+* Don't feel unable to follow details, but I'm self aware about this and I reread things several times. People call me a perfectionist. 
+* Extreme difficulty following schedules and budgeting time at all. Get really anxious about schedules because they never seem to include enough time. I try to only do One Thing A Day because of this. 
+* Stays seated at work but fidget in seat, but prefer to stand or pace where I don't get called out for it.
 
 ## Struggles
 * Feel like people are always slowing me down or interrupting me
