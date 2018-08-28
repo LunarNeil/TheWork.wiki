@@ -12,7 +12,22 @@
 * Feeling like a drag others
 
 ## ADHD?
+I'm not looking for a diagnosis because I want medication. What I really want is to understand why many things are more difficult for me than for other people, like listening, or following details, or keeping track of things, or controlling my wildly changing emotions. I feel like I live in constant frustration.
+
+I've made a lot of life choices to compensate for "being me" so I feel like I am in a good place, but I feel like I'm underachieving and I struggle with the guilt I have over that. I have a ton of hobbies and have a lot of guilt at not having the focus or dedication to pursue any of them either. Sometimes I get confident and over-sell what I can do, and then feel the energy drain out of me, even though I want to be working on it, until it gets so late into it that I have to put in huge amounts of time all at once and then it's never right, or good enough, and that seems to behow my whole life goes. Tons of potential, but squandered because I struggle to commit over a long period of time.
+
+I got good grades but in honesty, I did struggle in college, once my major started requiring me to do projects that were longer than a few "good days" of effort. My other classes asked for things like papers, which I always excelled at, since the words just pour out of me without me even 'thinking' about it. But my animation courses needed me to do a lot of stuff, lots of it boring, careful work, and I couldn't keep up. I would over-commit, take on too much, waste a lot time, and then put in work that was too little too late. I barely passed my last year, despite being an honors student otherwise, because my Final Project was a total disaster.
+
+When I finally moved out of a structured environment and off to Staunton, it all went downhill. It's been very hard, ever since then, for me to feel 'caught up' and my relationship with my wife requires me to really commit myself to mindfulness, focusing on her, thinking, and trying to remember what she says. Even so I fail pretty much every day and it frustrates me so much. It causes a lot of problems. That's why she encouraged me to seek therapy. She was worried it could be a fugue state or something because I'd completely blank on conversations and not remember things I had apparently agreed to or committed to join in with her.
+
+My emotions go from zero to sixty and back again and I have always struggled with a horrible temper. As a child this got me into a lot of problems. I did not suffer academically for it but socially it was a huge struggle. My parents never made it an issue for me, but looking back, it was a big part of how I needed to learn to cope with and manage the expectations of school.
+
+I don't struggle with much of my impulsive behavior, since I have learned not to trust it and to act more slowly. It still is a struggle in less 'important' situations, and I often do things that injure myself or cause problems. I break things a lot. I have a lot of issues with 'space' because I seem to bang into things.
+
+I worry that I'm searching for a convenient diagnosis because it will make me feel better to have something that causes this, which I can understand and try to fix, rather than this being 'personality' because I don't like this personality and I've been struggling against it my whole life.
+
 * Symptoms sound familiar, but maybe I don't have it. I have an extremely active internal life with constant daydreaming and creativity which helps me cope. I don't trust my impulses often but in many cases I have to act on them to get anything done. 
+* Never took notes well in school, had to rely on comprehension and research
 * Difficulty changing focus
 * Have structured my life to avoid tasks that bore me or take a long time to do
 * Feeling like interrupted a lot and that causes tasks to take a really long time 
