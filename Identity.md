@@ -22,12 +22,14 @@ When I finally moved out of a structured environment and off to Staunton, it all
 
 My emotions go from zero to sixty and back again and I have always struggled with a horrible temper. As a child this got me into a lot of problems. I did not suffer academically for it but socially it was a huge struggle. My parents never made it an issue for me, but looking back, it was a big part of how I needed to learn to cope with and manage the expectations of school.
 
-I don't struggle with much of my impulsive behavior, since I have learned not to trust it and to act more slowly. It still is a struggle in less 'important' situations, and I often do things that injure myself or cause problems. I break things a lot. I have a lot of issues with 'space' because I seem to bang into things.
+I don't struggle with much of my impulsive behavior, I was just a lonely weird kid. Some problems but nothing ever stuck. I have learned not to trust it and to act more slowly. It still is a struggle in less 'important' situations, and I often do things that injure myself or cause problems. I break things a lot. I have a lot of issues with 'space' because I seem to bang into things.
 
 I worry that I'm searching for a convenient diagnosis because it will make me feel better to have something that causes this, which I can understand and try to fix, rather than this being 'personality' because I don't like this personality and I've been struggling against it my whole life.
 
 * Symptoms sound familiar, but maybe I don't have it. I have an extremely active internal life with constant daydreaming and creativity which helps me cope. I don't trust my impulses often but in many cases I have to act on them to get anything done. 
 * Never took notes well in school, had to rely on comprehension and research
+* Immense trouble memorizing basic stuff like phone numbers, my home address, etc, as a kid. I still struggle with this. Took forever to learn how to tie shoes. Transpose numbers. Slow to start reading. I just now needed to think out the months four times before I got it right. It makes it very difficult to remember dates.
+* Routed office phone away to avoid distractions 
 * Difficulty changing focus
 * Have structured my life to avoid tasks that bore me or take a long time to do
 * Feeling like interrupted a lot and that causes tasks to take a really long time 
