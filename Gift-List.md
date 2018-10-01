@@ -1,6 +1,7 @@
 1. Fancy Hot Sauces
 1. Good Distilled Liquors
 1. High Quality Coffee
+1. Good Teas
 1. Premium Meats and Cheeses
 1. Nice Board Games
 1. Audiobook Subscription
