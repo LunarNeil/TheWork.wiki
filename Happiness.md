@@ -1,0 +1,1 @@
+* Birthdays and Christmas are very hard. I have difficulty with gifts. Don't want anything really. 
