@@ -8,3 +8,4 @@
 1. Hobby Stuff like Airplane Kits
 1. Immersion Blender
 1. Serious Eats Cookbook
+1. DELONGHI EC680 maybe? 
