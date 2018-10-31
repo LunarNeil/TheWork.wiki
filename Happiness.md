@@ -1,2 +1,3 @@
 * Birthdays and Christmas are very hard. I have difficulty with gifts. Don't want anything really. So finding things to buy is difficult, feels forced, and wasteful. Would probably be happier if I could get people to donate to a project of mine buy me something to get time back. 
-* Throw my own party next year. Less stressful than allowing outside variables to consume me with dread and anxiety. 
+* Throw my own party next year. Less stressful than allowing outside variables to consume me with dread and anxiety.
+* Need to schedule in downtime and possibly alone time to have it in. 
