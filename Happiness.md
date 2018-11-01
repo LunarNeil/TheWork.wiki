@@ -1,37 +1,24 @@
-* Days that celebrate me are hard in part because my feelings of inadequacy undermine the idea of self-celebration.
-* Focus on the process and a few accomplishments. Focus on family and friends rather than successes.
-* Throw my own party next year. Less stressful than allowing outside variables to consume me with dread and anxiety.
-* Need to schedule in downtime and possibly alone time to have it in.
-* Like above, need to schedule in Recovery Time after busy times, or upsetting events.
-
-# Solutions for Events
-* Schedule more "Big Events" ourselves
-* Plan my own Birthday and such
-* Communicate better about time commitments
-* Be honest about the importance of events
-* Be clear about expectations and needs
-* Prioritize events and time usage fairly
-* Be willing to come up with compromises or compensation
-* Take charge of your own fun and relaxation
-* Make scheduling for professional needs and family time too
-* Find time to be loving and caring
-
-
-
-## Halloween
-
+## Topics for Discussion
+* Really hate Halloween for no apparent reason
+* * Going around collecting candy, feelings of pressure, creeping up with need for costume, feeling silly?
+* * Not a fan of the gross imagery and stuff?
+* * Felt a lot better going as a family this year
+* Birthdays and other days that celebrate me are hard in part because my feelings of inadequacy undermine the idea of self-celebration.
+* * Plan my own Birthday to make sure I'll have fun and reduce the need to manage other people's feelings
+* * Come up with good gift ideas ahead of time for people to get me
+* * Focus on the process and a few accomplishments. Focus on family and friends rather than successes.
+* Schedules with no "Me-Time" feels abusive and awful
+* * Communicate better about time commitments
+* * Be honest about the importance of events
+* * Be clear about expectations and needs
+* * Prioritize events and time usage fairly
+* * Be willing to come up with compromises or compensation
+* * Take charge of your own fun and relaxation
+* * Schedule more "Big Events" ourselves
+* * Make scheduling for professional needs and family time too
+* * Find time to be loving and caring
 
 ## Cold War for my Time
-Solutions:
-* Communicate better about time commitments
-* Be honest about the importance of events
-* Be clear about expectations and needs
-* Prioritize events and time usage fairly
-* Be willing to come up with compromises or compensation
-* Take charge of your own fun and relaxation
-* Make scheduling for professional needs and family time too
-* Find time to be loving and caring
-
 Nothing else in the relationship is more competitive and zero-sum than the fights over time. I feel that many of the problems we face stem from what I perceive as a "cold war" for my time. I do mean "cold war" in the fullest context: spies, sabotage, and proxy wars abound for my time. Let me break that down.
 
 Nora and I share a schedule to make it easier to stay on the same page. The downside is that it allows her to assign things to my schedule without me knowing. This is usually helpful because I have not been good at managing schedules and lists in the past. But it can lead to moments of poor communication, such as when she will put something on my calendar and forget to tell me, and then later be sure we had a conversation about it where I approved of going, when to my knowledge I have no memory of hearing about or consenting to whatever obligation is now happening tomorrow or today. The battle over my time can lead to exhausting fights even when we do talk about it first.
