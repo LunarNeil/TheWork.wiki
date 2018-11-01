@@ -4,6 +4,23 @@
 * Need to schedule in downtime and possibly alone time to have it in.
 * Like above, need to schedule in Recovery Time after busy times, or upsetting events.
 
+# Solutions for Events
+* Schedule more "Big Events" ourselves
+* Plan my own Birthday and such
+* Communicate better about time commitments
+* Be honest about the importance of events
+* Be clear about expectations and needs
+* Prioritize events and time usage fairly
+* Be willing to come up with compromises or compensation
+* Take charge of your own fun and relaxation
+* Make scheduling for professional needs and family time too
+* Find time to be loving and caring
+
+
+
+## Halloween
+
+
 ## Cold War for my Time
 Solutions:
 * Communicate better about time commitments
