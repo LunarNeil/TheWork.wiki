@@ -5,6 +5,16 @@
 * Like above, need to schedule in Recovery Time after busy times, or upsetting events.
 
 ## Cold War for my Time
+Solutions:
+* Communicate better about time commitments
+* Be honest about the importance of events
+* Be clear about expectations and needs
+* Prioritize events and time usage fairly
+* Be willing to come up with compromises or compensation
+* Take charge of your own fun and relaxation
+* Make scheduling for professional needs and family time too
+* Find time to be loving and caring
+
 Nothing else in the relationship is more competitive and zero-sum than the fights over time. I feel that many of the problems we face stem from what I perceive as a "cold war" for my time. I do mean "cold war" in the fullest context: spies, sabotage, and proxy wars abound for my time. Let me break that down.
 
 Nora and I share a schedule to make it easier to stay on the same page. The downside is that it allows her to assign things to my schedule without me knowing. This is usually helpful because I have not been good at managing schedules and lists in the past. But it can lead to moments of poor communication, such as when she will put something on my calendar and forget to tell me, and then later be sure we had a conversation about it where I approved of going, when to my knowledge I have no memory of hearing about or consenting to whatever obligation is now happening tomorrow or today. The battle over my time can lead to exhausting fights even when we do talk about it first.
