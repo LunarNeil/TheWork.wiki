@@ -1,3 +1,4 @@
+* Monsters as metaphors for all the stupid, arbitrary, tragic things that happen
 * World of Monsters -- we're the food, but that's just how it's always been
 * Hearts that don't beat, no blood in the veins
 * Dust
