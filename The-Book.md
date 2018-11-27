@@ -1,3 +1,8 @@
+* World of Monsters -- we're the food, but that's just how it's always been
+* Hearts that don't beat, no blood in the veins
+* Dust
+* Sugar and Salt
+* Fair Trade
 * Gods in the Desert
 * Isolation
 * Impossibility of Communication
