@@ -7,6 +7,7 @@
 1. Nice Board Games
 1. Airplane Model Stuff
 1. --specific items--
+1. Bluetooth Speaker
 1. Better Banjo Strap
 1. Old Town Songbook
 1. Banjo String Cleaner
